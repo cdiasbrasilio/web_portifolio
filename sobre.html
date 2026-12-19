@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre | Cristiano Brasilio</title>
+  <meta name="description" content="Trajetória técnica, formação e competências de Cristiano Brasilio em Desenvolvimento Full Stack e Systems Reliability." />
+  <link rel="canonical" href="https://cdiasbrasilio.com/sobre.html" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="logo-tag"><</span>Cristiano Brasilio<span class="logo-tag">/></span></a>
+      </div>
+
+      <div class="nav-actions">
+        <nav class="nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" data-translate="navHome">Início</a>
+          <a href="sobre.html" class="active" data-translate="navAbout">Sobre</a>
+          <a href="projetos.html" data-translate="navProjects">Projetos</a>
+          <a href="contato.html" data-translate="navContact">Contato</a>
+        </nav>
+
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma">🇺🇸</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag" data-translate="aboutTitle">Sobre mim</p>
+        <h1>Trajetória em <span class="highlight">Engenharia de Software</span> & Confiabilidade</h1>
+        <p class="hero-subtitle" data-translate="aboutP1">
+          Estudante de Análise e Desenvolvimento de Sistemas com atuação focada em engenharia de software, confiabilidade de aplicações e automação de processos.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container section-grid">
+        <div>
+          <h2 class="section-title">Resumo</h2>
+        </div>
+        <div class="section-content">
+          <p data-translate="aboutP2">
+            Na Cedis Consultores em Sistemas de Informação (Systems Reliability & Support), atuo no diagnóstico de erros em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases relacionais no SQL Server (SSMS).
+          </p>
+          <p data-translate="aboutP3">
+            Como Software Developer Freelancer, projeto e entrego aplicações web, landing pages SPA e sistemas de gestão com foco em arquitetura limpa, performance e experiência do utilizador.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Experiência Técnica</h2>
+            <p class="section-subtitle">Apenas funções diretamente ligadas a desenvolvimento, confiabilidade e dados.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta">Fev 2026 – Atual • Sintra, Portugal</p>
+            <h3>Cedis Consultores em Sistemas de Informação</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Systems Reliability & Support</p>
+            <p style="color: var(--muted); margin: 0;">
+              Diagnóstico de bugs em C# e JavaScript, testes unitários, deploys em IIS, manutenção em SQL Server (SSMS) e comunicação técnica com clientes.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta">Mar 2025 – Atual • Lisboa, Portugal</p>
+            <h3>Freelancer</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Software Developer</p>
+            <p style="color: var(--muted); margin: 0;">
+              Desenvolvimento de soluções web personalizadas, SPAs e interfaces de gestão com foco em escalabilidade, UX e modelagem relacional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Formação & Certificações</h2>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta">Previsão 2027</p>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p style="color: var(--muted); margin: 0;">Estácio — Graduação em andamento.</p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta">Formação complementar</p>
+            <h3>Web Developer (ProgBR) & AWS Cloud Practitioner</h3>
+            <p style="color: var(--muted); margin: 0;">Web Developer concluído (2025); AWS Certified Cloud Practitioner em curso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.</p>
+      <p class="footer-small" data-translate="footerBuilt">HTML5, CSS3 & JavaScript • GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+
+</html>
