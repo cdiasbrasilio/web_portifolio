@@ -2,223 +2,193 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cristiano Brasilio | Desenvolvedor Full Stack</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Link para Fonte -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristiano Brasilio | Desenvolvedor Full Stack & Systems Reliability</title>
+  <meta name="description" content="Portfólio de Cristiano Brasilio — Desenvolvedor Full Stack e Systems Reliability (Python, JavaScript, C#, SQL, .NET, React e Flask) em Lisboa." />
+  <link rel="canonical" href="https://cdiasbrasilio.com/" />
+  <meta property="og:title" content="Cristiano Brasilio | Desenvolvedor Full Stack" />
+  <meta property="og:description" content="Experiência em Cedis e Freelancer, aplicações web, automação e projetos em destaque." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cdiasbrasilio.com/" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 </head>
 
 <body>
-    <!-- Navegação -->
-    <header class="header">
-        <div class="container nav-container">
-            <div class="logo">
-                <span>&lt;Cristiano Brasilio/&gt;</span>
-            </div>
-            <nav class="nav">
-                <a href="#about" data-translate="navAbout">Sobre</a>
-                <a href="#projects" data-translate="navProjects">Projetos</a>
-                <a href="#skills" data-translate="navSkills">Skills</a>
-                <a href="#contact" data-translate="navContact">Contato</a>
-            </nav>
-            <button id="lang-toggle" class="lang-btn" aria-label="Mudar idioma">🇺🇸</button>
-            <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
-                ☰
-            </button>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="logo-tag"><</span>Cristiano Brasilio<span class="logo-tag">/></span></a>
+      </div>
+
+      <div class="nav-actions">
+        <nav class="nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" class="active" data-translate="navHome">Início</a>
+          <a href="sobre.html" data-translate="navAbout">Sobre</a>
+          <a href="projetos.html" data-translate="navProjects">Projetos</a>
+          <a href="contato.html" data-translate="navContact">Contato</a>
+        </nav>
+
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma">🇺🇸</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-tag" data-translate="heroTag">Full Stack Software Developer • Python, JavaScript, C# & SQL</p>
+          <h1 data-translate="heroTitle">Olá, eu sou <span class="highlight">Cristiano Brasilio</span>.</h1>
+          <p class="hero-subtitle" data-translate="heroSubtitle">
+            Desenvolvedor focado em aplicações web escaláveis, confiabilidade de sistemas (C#/.NET, SQL Server, IIS) e automação com Python, React e Flask.
+          </p>
+          <div class="hero-actions">
+            <a href="projetos.html" data-translate="btnProjects" class="btn-primary">Ver projetos</a>
+            <a href="contato.html" data-translate="btnContact" class="btn-secondary">Entrar em contato</a>
+          </div>
+          <div class="hero-extra">
+            <span class="dot"></span>
+            <span data-translate="heroAvailable">Disponível para oportunidades em Engenharia de Software & Dados.</span>
+          </div>
         </div>
-    </header>
-    <!-- Hero / Introdução -->
-    <main>
-        <section class="hero">
-            <div class="container hero-content">
-                <div class="hero-text">
-                    <p class="hero-tag" data-translate="heroTag">Desenvolvedor de Software Full Stack • Com enfâse em Python, C e SQL</p>
-                    <h1 data-translate="heroTitle">Olá, eu sou <span class="highlight">Cristiano Brasilio</span>.</h1>
-                    <p class="hero-subtitle" data-translate="heroSubtitle">
-                        "Apaixonado por tecnologia e em constante evolução técnica. Unindo a minha experiência em 
-                        liderança e operações à engenharia de software, foco-me na criação de aplicações web escaláveis 
-                        e orientadas a resultados. Desenvolvo soluções robustas explorando diversas stacks, sempre com o 
-                        objetivo de aliar eficiência técnica a valor de negócio."
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#projects" data-translate="btnProjects" class="btn-primary">Ver projetos</a>
-                        <a href="#contact" data-translate="btnContact" class="btn-secondary">Entrar em contato</a>
-                    </div>
-                    <div class="hero-extra">
-                        <span class="dot"></span>
-                        <span data-translate="heroAvailable">Disponível para oportunidades.</span>
-                    </div>
-                </div>
-                <div class="hero-aside">
-                    <div class="hero-card">
-                        <p class="hero-card-title" data-translate="cardLocationTitle">Baseado em</p>
-                        <p class="hero-card-text" data-translate="cardLocationText">Lisboa, Portugal</p>
-                    </div>
-                    <div class="hero-card">
-                        <p class="hero-card-title" data-translate="cardExpTitle">Experiência</p>
-                        <p class="hero-card-text" data-translate="cardExpText">1 Ano de Desenvolvimento Full Stack e Dados</p>
-                    </div>
-                    <div class="hero-card">
-                        <p class="hero-card-title" data-translate="cardStackTitle">Stacks</p>
-                        <p class="hero-card-text">Python • JavaScript • C • PHP •<br>SQL • Power BI</p>
-                    </div>
-                </div>
-            </div>
-            </div>
-        </section>
 
-        <!-- Sobre -->
-        <section id="about" class="section">
-            <div class="container section-grid">
-                <div>
-                    <h2 class="section-title" data-translate="aboutTitle">Sobre mim</h2>
-                </div>
-                <div class="section-content">
-                    <p data-translate="aboutP1">
-                        Sou um profissional com uma trajetória marcada pela transição estratégica da Engenharia 
-                        Civil e Gestão de Operações para o desenvolvimento de software. 
-                        Atualmente, frequento a licenciatura em Análise e Desenvolvimento de Sistemas , 
-                        combinando uma mentalidade analítica rigorosa com a capacidade de entregar soluções 
-                        tecnológicas que geram impacto direto no negócio.
-                    </p>
-                    <p data-translate="aboutP2">
-                        Ao longo da minha carreira, especializei-me em transformar desafios operacionais em 
-                        eficiência através do código e de dados. Como Station Manager na Drivalia, liderei 
-                        equipas focadas em resultados, onde implementei sistemas de monitorização em Power BI que 
-                        garantiram uma precisão de inventário superior a 98%. Na Synergies, desenvolvi autonomamente 
-                        uma ferramenta em Python e Flask para automatizar o acompanhamento de contratos da Gold Energy, 
-                        o que resultou num aumento de 15% na taxa de fecho de novos negócios.
-                    </p>
-                    <p data-translate="aboutP3">
-                        No que diz respeito a competências técnicas e resultados, possuo experiência sólida no 
-                        desenvolvimento de aplicações Full Stack, tendo construído uma plataforma de E-commerce 
-                        completa com React e Flask focada em escalabilidade e experiência do utilizador (UX). 
-                        Complemento este perfil com competências em automação e dados, incluindo o uso prático de SQL 
-                        e PostgreSQL para estruturar sistemas que gerem volumes de dados superiores a 5000 utilizadores, 
-                        e uma elevada adaptabilidade cultural apoiada pela fluência em Inglês (C1), o que me permite 
-                        colaborar eficazmente em ambientes internacionais e articular soluções com stakeholders técnicos 
-                        e comerciais.
-                    </p>
-                    <p data-translate="aboutP4">
-                        Procuro oportunidades que valorizem determinação, responsabilidade e vontade de evoluir.
-                        Acredito no poder da aprendizagem contínua e estou comprometido em construir uma carreira
-                        sólida,
-                        contribuindo para equipas que buscam inovação, qualidade e crescimento.
-                    </p>
-                </div>
-            </div>
-        </section>
-        <!-- Projetos -->
-        <section id="projects" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" data-translate="projectsTitle">Projetos em destaque</h2>
-                    <p class="section-subtitle" data-translate="projectsSubtitle">
-                        Projetos que refletem minha evolução como desenvolvedor, explorando lógica de programação,
-                        estruturas de software e aplicações web.
-                    </p>
-                </div>
+        <aside class="hero-aside" aria-label="Resumo profissional">
+          <div class="hero-card">
+            <p class="hero-card-title" data-translate="cardLocationTitle">Baseado em</p>
+            <p class="hero-card-text" data-translate="cardLocationText">Lisboa / Sintra, Portugal</p>
+          </div>
+          <div class="hero-card">
+            <p class="hero-card-title" data-translate="cardCurrentTitle">Atuação atual (Tech)</p>
+            <p class="hero-card-text" data-translate="cardCurrentText">Cedis (Systems Reliability) & Freelancer</p>
+          </div>
+          <div class="hero-card">
+            <p class="hero-card-title" data-translate="cardStackTitle">Stacks principais</p>
+            <p class="hero-card-text">Python • JavaScript • C# / .NET • SQL Server • PostgreSQL • React • Flask</p>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-                <div class="projects-grid" id="projectsGrid">
-                    <!-- Projetos serão inseridos via JavaScript -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section id="skills" class="section">
-            <div class="container section-grid">
-                <div>
-                    <h2 class="section-title" data-translate="skillsTitle">Skills</h2>
-                </div>
-                <div class="section-content skills-grid">
-                    <div class="skills-group">
-                        <h3 data-translate="skillsFullStack">Full Stack</h3>
-                        <ul>
-                            <li>Python</li>
-                            <li>JavaScript (ES6+)</li>
-                            <li>C</li>
-                            <li>SQL</li>
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>PHP</li>
-                        </ul>
-                    </div>
-                    <div class="skills-group">
-                        <h3 data-translate="skillsFrameworks">Frameworks</h3>
-                        <ul>
-                            <li>React (JavaScript)</li>
-                            <li>Flask (Python)</li>
-                            <li>Django (Python)</li>
-                            <li>Bootstrap (CSS)</li>
-                            <li>Tailwind CSS</li>
-                        </ul>
-                    </div>
-                    <div class="skills-group">
-                        <h3 data-translate="skillsTools">Ferramentas</h3>
-                        <ul>
-                            <li>Git & GitHub</li>
-                            <li>PostgreSQL</li>
-                            <li>Power BI</li>
-                            <li>Docker</li>
-                            <li>VS Code</li>
-                            <li>Pycharm</li>
-                        </ul>
-                    </div>
-                    <div class="skills-group">
-                        <h3 data-translate="skillsOther">Outros</h3>
-                        <ul>
-                            <li data-translate="skillsBestPractices">Boas práticas de UI/UX</li>
-                            <li data-translate="skillsTeamwork">Trabalho em equipe</li>
-                            <li data-translate="skillsComunication">Comunicação assertiva</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contato -->
-        <section id="contact" class="section section-alt">
-            <div class="container section-grid">
-                <div>
-                    <h2 class="section-title" data-translate="contactTitle">Contato</h2>
-                </div>
-                <div class="section-content">
-                    <p data-translate="contactText">
-                        Curtiu meu trabalho ou quer conversar sobre alguma oportunidade?
-                        Ficarei feliz em falar com você.
-                    </p>
-                    <p class="contact-highlight">
-                        <strong data-translate="contactEmail">Email:</strong> <a
-                            href="mailto:c.diasbrasilio@outlook.com">c.diasbrasilio@outlook.com</a>
-                    </p>
-                    <p class="contact-highlight">
-                        <strong data-translate="contactLinkedin">LinkedIn:</strong> <a
-                            href="https://www.linkedin.com/in/cristiano-jos%C3%A9-dias-bras%C3%ADlio-642920219/"
-                            target="_blank" rel="noreferrer">Cristiano Brasilio</a>
-                    </p>
-                    <p class="contact-highlight">
-                        <strong data-translate="contactGithub">GitHub:</strong> <a
-                            href="https://github.com/cdiasbrasilio" target="_blank" rel="noreferrer">cdiasbrasilio</a>
-                    </p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Rodapé -->
-    <footer class="footer">
-        <div class="container footer-content">
-            <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.
+    <!-- Experiência Tech (apenas Cedis e Freelancer) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="expTitle">Experiência em Desenvolvimento & Confiabilidade</h2>
+            <p class="section-subtitle" data-translate="expSubtitle">
+              Foco exclusivo na minha trajetória recente em engenharia de software, suporte técnico avançado e entrega de soluções.
             </p>
-            <p class="footer-small" data-translate="footerBuilt">Construído com HTML, CSS e JavaScript.</p>
+          </div>
+          <a href="sobre.html" class="btn-secondary" data-translate="btnMoreAbout">Ver trajetória completa</a>
         </div>
-    </footer>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta">Fev 2026 – Atual • Sintra, Portugal</p>
+            <h3>Cedis Consultores em Sistemas de Informação</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Systems Reliability & Support</p>
+            <p style="color: var(--muted); margin: 0;">
+              Diagnóstico de erros em C# e JavaScript, testes unitários, publicação via IIS, manutenção relacional em SQL Server (SSMS) e alinhamento técnico com clientes.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta">Mar 2025 – Atual • Lisboa, Portugal</p>
+            <h3>Freelancer</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Software Developer</p>
+            <p style="color: var(--muted); margin: 0;">
+              Desenvolvimento de aplicações web sob medida, landing pages SPA e sistemas de gestão com foco em arquitetura limpa, UX e bancos relacionais.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos em destaque (renderizados pelo script.js) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="projectsTitle">Projetos em destaque</h2>
+            <p class="section-subtitle" data-translate="projectsSubtitle">
+              Inclui portfólio pessoal, comparador de tarifas, landing page para nail designer e gestão de imóveis (curta e longa duração).
+            </p>
+          </div>
+          <a href="projetos.html" class="btn-secondary" data-translate="btnAllProjects">Ver todos os projetos</a>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt">
+      <div class="container section-grid">
+        <div>
+          <h2 class="section-title" data-translate="skillsTitle">Skills técnicas</h2>
+        </div>
+        <div class="section-content skills-grid">
+          <div class="skills-group">
+            <h3 data-translate="skillsLanguages">Linguagens</h3>
+            <ul>
+              <li>Python</li>
+              <li>JavaScript (ES6+)</li>
+              <li>C#</li>
+              <li>SQL</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h3 data-translate="skillsFrameworks">Frameworks</h3>
+            <ul>
+              <li>React</li>
+              <li>Flask / FastAPI</li>
+              <li>Django</li>
+              <li>.NET</li>
+              <li>Tailwind / Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h3 data-translate="skillsDataCloud">Dados & Infra</h3>
+            <ul>
+              <li>PostgreSQL</li>
+              <li>SQL Server (SSMS)</li>
+              <li>IIS</li>
+              <li>Git & GitHub</li>
+              <li>Power BI</li>
+            </ul>
+          </div>
+          <div class="skills-group">
+            <h3 data-translate="skillsPractice">Práticas</h3>
+            <ul>
+              <li>Testes unitários</li>
+              <li>UI/UX & Acessibilidade</li>
+              <li>Inglês (C1)</li>
+              <li>Espanhol (B1)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.</p>
+      <p class="footer-small" data-translate="footerBuilt">HTML5, CSS3 & JavaScript • GitHub Pages</p>
+    </div>
+  </footer>
 </body>
 
 </html>
