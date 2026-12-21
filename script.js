@@ -219,6 +219,7 @@ const translations = {
     tagUnitTests: 'Testes unitários',
     tagInProgress: 'Em andamento',
     tagCompleted: 'Concluído',
+    projectsPageTitle: "Portfólio de <span class='highlight'>Projetos</span>",
   },
 
   en: {
@@ -352,6 +353,7 @@ const translations = {
     tagUnitTests: 'Unit testing',
     tagInProgress: 'In progress',
     tagCompleted: 'Completed',
+    projectsPageTitle: "Portfolio of <span class='highlight'>Projects</span>",
   },
 };
 
@@ -446,7 +448,7 @@ function applyTranslations(lang) {
     const key = el.getAttribute('data-translate');
     if (!key || !(key in dict)) return;
 
-    if (key === 'heroTitle' || key === 'aboutHeroTitle') {
+    if (key === 'heroTitle' || key === 'aboutHeroTitle' || key === 'projectsPageTitle') {
       el.innerHTML = dict[key];
     } else if (key === 'footerRights') {
       const year = yearSpan ? yearSpan.textContent : String(new Date().getFullYear());
