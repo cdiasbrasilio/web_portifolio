@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeria — Gestão de Imóveis | Cristiano Brasilio</title>
+  <meta name="description" content="Capturas de tela do projeto Gestão de Imóveis (Curta e Longa Duração)." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="logo-tag"><</span>Cristiano Brasilio<span class="logo-tag">/></span></a>
+      </div>
+
+      <div class="nav-actions">
+        <nav class="nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" data-translate="navHome">Início</a>
+          <a href="sobre.html" data-translate="navAbout">Sobre</a>
+          <a href="projetos.html" class="active" data-translate="navProjects">Projetos</a>
+          <a href="contato.html" data-translate="navContact">Contato</a>
+        </nav>
+
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma">🇺🇸</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag">Projeto privado • Capturas de tela</p>
+        <h1 data-translate="project3_title">Gestão de Imóveis (Curta e Longa Duração)</h1>
+        <p class="hero-subtitle" data-translate="project3_description">
+          Interface web para gestão de propriedades de curta duração (alojamento local/temporada) e longa duração (estudantes/contratos).
+        </p>
+        <div class="hero-actions">
+          <a href="projetos.html" class="btn-secondary">← Voltar para Projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container" style="display: flex; flex-direction: column; gap: 2rem;">
+        <!-- 👇 COLOQUE SUAS FOTOS AQUI (troque os nomes pelos arquivos reais em assets/imoveis/) -->
+        <img src="assets/imoveis/01-pagina.png" alt="Captura 1 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/02-pagina.png" alt="Captura 2 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/03-pagina.png" alt="Captura 3 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/04-pagina.png" alt="Captura 4 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/05-pagina.png" alt="Captura 5 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/06-pagina.png" alt="Captura 6 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/07-pagina.png" alt="Captura 7 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+        <img src="assets/imoveis/08-pagina.png" alt="Captura 8 - Gestão de Imóveis" style="width: 100%; height: auto; border-radius: 0.75rem;" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.</p>
+      <p class="footer-small" data-translate="footerBuilt">HTML5, CSS3 & JavaScript • GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+
+</html>

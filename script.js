@@ -50,8 +50,9 @@ const projects = [
     descriptionKey: 'project3_description',
     highlightKey: 'project3_highlight',
     tags: ['React', 'Vite', 'Tailwind CSS', 'JavaScript'],
-    liveUrl: '',
-    repoUrl: 'https://github.com/cdiasbrasilio',
+    liveUrl: 'galeria-imoveis.html',
+    linkLabelKey: 'projectsGalleryLink',
+    repoUrl: '',
   },
   {
     titleKey: 'project2_title',
@@ -115,12 +116,6 @@ const translations = {
     expTitle: 'Experiência em Desenvolvimento, Dados & Confiabilidade',
     expSubtitle:
       'Desenvolvedor de software e wep aplicações com confiabilidade de sistemas, dados e entrega de soluções.',
-    expCedisText:
-      'Diagnóstico e resolução de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo estabilidade e alinhamento técnico com clientes',
-    projectTagUnitTests: 'Testes unitários',
-
-    expFreelancerText:
-      'Desenvolvimento de aplicações web full stack, APIs em Python (Flask/FastAPI), manipulação de dados e sistemas de gestão com arquitetura limpa, foco em UX e bases relacionais.',
 
     aboutTitle: 'Sobre mim',
     aboutP1:
@@ -135,6 +130,7 @@ const translations = {
       'Inclui portfólio pessoal, comparador de tarifas, landing page para nail designer e gestão de imóveis (curta e longa duração).',
     projectsGitHubLink: 'Código no GitHub',
     projectsLiveLink: 'Ver projeto',
+    projectsGalleryLink: 'Ver fotos',
 
     skillsTitle: 'Skills técnicas',
     skillsLanguages: 'Linguagens',
@@ -184,7 +180,7 @@ const translations = {
     project3_description:
       'Interface web para gestão de propriedades de curta duração (alojamento local/temporada) e longa duração (estudantes/contratos).',
     project3_highlight:
-      'Separação modular de fluxos, visualização de carteira e preparação para integração com API.',
+      'Separação modular de fluxos, visualização de carteira e preparação para integração com API e Banco de Dados.',
   },
 
   en: {
@@ -216,13 +212,6 @@ const translations = {
     expSubtitle:
       'Software developer and web applications with system reliability, data, and solution delivery.',
 
-    expCedisText:
-      'Bug diagnostics and resolution in C# and JavaScript, unit testing, IIS deployment, and SQL Server (SSMS) maintenance, ensuring stability and technical alignment with clients.',
-    projectTagUnitTests: 'Unit testing',
-
-    expFreelancerText:
-      'Full stack web application development, Python APIs (Flask/FastAPI), data manipulation, and management systems with clean architecture, UX focus, and relational databases.',
-
     aboutTitle: 'About me',
     aboutP1:
       'Systems Analysis and Development student focused on software engineering, application reliability, and workflow automation.',
@@ -236,6 +225,7 @@ const translations = {
       'Includes personal portfolio, tariff comparator, nail designer landing page, and short/long-term property management.',
     projectsGitHubLink: 'Code on GitHub',
     projectsLiveLink: 'Live project',
+    projectsGalleryLink: 'View screenshots',
 
     skillsTitle: 'Technical skills',
     skillsLanguages: 'Languages',
@@ -285,7 +275,7 @@ const translations = {
     project3_description:
       'Web interface for managing short-term rentals and long-term student/lease properties.',
     project3_highlight:
-      'Modular workflow separation, portfolio overview, and API-ready structure.',
+      'Modular workflow separation, portfolio overview, and API-ready structure with database integration.',
   },
 };
 
@@ -293,8 +283,11 @@ function createLink(href, label) {
   const anchor = document.createElement('a');
   anchor.href = href;
   anchor.className = 'project-link';
-  anchor.target = '_blank';
-  anchor.rel = 'noreferrer';
+
+  if (/^https?:\/\//i.test(href)) {
+    anchor.target = '_blank';
+    anchor.rel = 'noreferrer';
+  }
 
   const text = document.createElement('span');
   text.textContent = label;
@@ -351,7 +344,11 @@ function loadProjects() {
     linksWrapper.className = 'project-links';
 
     if (project.liveUrl && project.liveUrl.trim() !== '' && project.liveUrl !== '#') {
-      linksWrapper.appendChild(createLink(project.liveUrl, dict.projectsLiveLink));
+      const liveLabel =
+        project.linkLabelKey && dict[project.linkLabelKey]
+          ? dict[project.linkLabelKey]
+          : dict.projectsLiveLink;
+      linksWrapper.appendChild(createLink(project.liveUrl, liveLabel));
     }
     if (project.repoUrl && project.repoUrl.trim() !== '') {
       linksWrapper.appendChild(createLink(project.repoUrl, dict.projectsGitHubLink));
