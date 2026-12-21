@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre | Cristiano Brasilio</title>
+  <meta name="description" content="Trajetória técnica, formação, stacks e projetos de Cristiano Brasilio em Desenvolvimento Full Stack e Systems Reliability." />
+  <link rel="canonical" href="https://cdiasbrasilio.com/sobre.html" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="logo-tag"><</span>Cristiano Brasilio<span class="logo-tag">/></span></a>
+      </div>
+
+      <div class="nav-actions">
+        <nav class="nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" data-translate="navHome">Início</a>
+          <a href="sobre.html" class="active" data-translate="navAbout">Sobre</a>
+          <a href="projetos.html" data-translate="navProjects">Projetos</a>
+          <a href="contato.html" data-translate="navContact">Contato</a>
+        </nav>
+
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma">🇺🇸</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag" data-translate="aboutHeroTag">Full Stack Software Developer • Python, JavaScript, C# & SQL</p>
+        <h1 data-translate="aboutHeroTitle">Trajetória em <span class="highlight">Engenharia de Software</span>, Dados & Confiabilidade</h1>
+        <p class="hero-subtitle" data-translate="aboutHeroSubtitle">
+          Como construo aplicações web, APIs e rotinas de sustentação com foco em estabilidade operacional, clareza arquitetural e impacto real em produção.
+        </p>
+      </div>
+    </section>
+
+    <!-- Resumo -->
+    <section class="section section-alt">
+      <div class="container section-grid">
+        <div>
+          <h2 class="section-title" data-translate="aboutSummaryTitle">Resumo</h2>
+        </div>
+        <div class="section-content">
+          <p data-translate="aboutSummaryP1">
+            Sou estudante de Análise e Desenvolvimento de Sistemas (Estácio) baseado em Lisboa, com atuação que une confiabilidade de sistemas em ambiente corporativo e desenvolvimento full stack orientado a dados.
+          </p>
+          <p data-translate="aboutSummaryP2">
+            Na Cedis Consultores em Sistemas de Informação (Systems Reliability & Support), atuo no diagnóstico de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo continuidade operacional e alinhamento técnico com clientes.
+          </p>
+          <p data-translate="aboutSummaryP3">
+            Como Software Developer Freelancer, desenho e entrego soluções sob medida usando Python (Flask, FastAPI, Django), JavaScript/React e bancos relacionais (PostgreSQL, SQL Server). No catálogo prático, isso aparece em produtos como o Comparador de Faturas e Tarifas (lógica de cálculo e leitura comercial), o Studio NM (SPA em React e Tailwind CSS focada em conversão) e a Gestão de Imóveis de curta e longa duração (com galeria visual para preservar o código privado).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência Técnica -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="aboutExpTitle">Experiência Técnica</h2>
+            <p class="section-subtitle" data-translate="aboutExpSubtitle">
+              Atuação focada exclusivamente em engenharia de software, confiabilidade de aplicações e dados.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta" data-translate="expCedisMeta">Fev 2026 – Atual • Sintra, Portugal</p>
+            <h3>Cedis Consultores em Sistemas de Informação</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Systems Reliability & Support</p>
+            <p style="color: var(--muted); margin: 0;" data-translate="expCedisDesc">
+              Diagnóstico e resolução de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo estabilidade e alinhamento técnico com clientes.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">C#</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">SQL Server</span>
+              <span class="project-tag">SSMS</span>
+              <span class="project-tag">IIS</span>
+              <span class="project-tag" data-translate="tagUnitTests">Testes unitários</span>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta" data-translate="expFreelancerMeta">Mar 2025 – Atual • Lisboa, Portugal</p>
+            <h3>Freelancer</h3>
+            <p class="hero-card-text" style="color: var(--muted); margin-bottom: 0.75rem;">Software Developer</p>
+            <p style="color: var(--muted); margin: 0;" data-translate="expFreelancerDesc">
+              Desenvolvimento de aplicações web full stack, APIs em Python (Flask/FastAPI), interfaces em React, manipulação de dados e sistemas de gestão com arquitetura limpa e bases relacionais.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI / Flask</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">SQL Server</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formação & Certificações (3 cards separados) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="aboutEduTitle">Formação & Certificações</h2>
+            <p class="section-subtitle" data-translate="aboutEduSubtitle">
+              Graduação, formações concluídas e trilhas em andamento (fácil de expandir com novos cursos).
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: Faculdade -->
+          <article class="info-card">
+            <p class="info-meta" data-translate="eduDegreeMeta">Previsão 2027 • Graduação</p>
+            <h3 data-translate="eduDegreeTitle">Análise e Desenvolvimento de Sistemas</h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="eduDegreeDesc">
+              Estácio — Graduação focada em engenharia de software, modelagem de dados, arquitetura de sistemas e boas práticas.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag" data-translate="tagInProgress">Em andamento</span>
+              <span class="project-tag">SQL</span>
+              <span class="project-tag">Arquitetura</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Web Developer -->
+          <article class="info-card">
+            <p class="info-meta" data-translate="eduWebMeta">Concluído • 2025</p>
+            <h3 data-translate="eduWebTitle">Web Developer</h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="eduWebDesc">
+              ProgBR — Formação prática em desenvolvimento web full stack, JavaScript, APIs e fundamentos de aplicações.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag" data-translate="tagCompleted">Concluído</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">Web</span>
+            </div>
+          </article>
+
+          <!-- Card 3: Cloud -->
+          <article class="info-card">
+            <p class="info-meta" data-translate="eduCloudMeta">Em curso • Cloud</p>
+            <h3 data-translate="eduCloudTitle">AWS Certified Cloud Practitioner</h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="eduCloudDesc">
+              Trilha de fundamentos de nuvem AWS: arquitetura, segurança, IAM, redes, custos e modelos de serviço.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag" data-translate="tagInProgress">Em andamento</span>
+              <span class="project-tag">AWS</span>
+              <span class="project-tag">Cloud</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.</p>
+      <p class="footer-small" data-translate="footerBuilt">HTML5, CSS3 & JavaScript • GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+
+</html>

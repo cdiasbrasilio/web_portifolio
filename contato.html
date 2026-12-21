@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Cristiano Brasilio</title>
+  <meta name="description" content="Entre em contato com Cristiano Brasilio por e-mail, LinkedIn ou GitHub." />
+  <link rel="canonical" href="https://cdiasbrasilio.com/contato.html" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="index.html"><span class="logo-tag"><</span>Cristiano Brasilio<span class="logo-tag">/></span></a>
+      </div>
+
+      <div class="nav-actions">
+        <nav class="nav" id="mainNav" aria-label="Navegação principal">
+          <a href="index.html" data-translate="navHome">Início</a>
+          <a href="sobre.html" data-translate="navAbout">Sobre</a>
+          <a href="projetos.html" data-translate="navProjects">Projetos</a>
+          <a href="contato.html" class="active" data-translate="navContact">Contato</a>
+        </nav>
+
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Mudar idioma">🇺🇸</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag" data-translate="contactTitle">Contato</p>
+        <h1 data-translate="contactHeading">Vamos <span class="highlight">conversar</span></h1>
+        <p class="hero-subtitle" data-translate="contactText">
+          Curtiu meu trabalho ou quer conversar sobre alguma oportunidade técnica? Ficarei feliz em falar com você.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="contactChannelsTitle">Canais diretos</h2>
+            <p class="section-subtitle" data-translate="contactChannelsSubtitle">
+              Escolha o canal mais prático para oportunidades em Engenharia de Software, Dados ou freelas.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactEmail">Email:</p>
+            <h3><a href="mailto:c.diasbrasilio@outlook.com">c.diasbrasilio@outlook.com</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactEmailDesc">
+              Resposta direta para propostas, entrevistas e detalhes de projeto.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactLinkedin">LinkedIn:</p>
+            <h3><a href="https://www.linkedin.com/in/cristiano-brasilio/" target="_blank" rel="noreferrer">linkedin.com/in/cristiano-brasilio</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactLinkedinDesc">
+              Histórico profissional, recomendações e networking técnico.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactGithub">GitHub:</p>
+            <h3><a href="https://github.com/cdiasbrasilio" target="_blank" rel="noreferrer">github.com/cdiasbrasilio</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactGithubDesc">
+              Repositórios públicos, experimentos e código de projetos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p data-translate="footerRights">© <span id="year"></span> Cristiano Brasilio. Todos os direitos reservados.</p>
+      <p class="footer-small" data-translate="footerBuilt">HTML5, CSS3 & JavaScript • GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+
+</html>
