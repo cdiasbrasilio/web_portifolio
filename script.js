@@ -115,6 +115,12 @@ const translations = {
     expTitle: 'Experiência em Desenvolvimento, Dados & Confiabilidade',
     expSubtitle:
       'Desenvolvedor de software e wep aplicações com confiabilidade de sistemas, dados e entrega de soluções.',
+    expCedisText:
+      'Diagnóstico e resolução de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo estabilidade e alinhamento técnico com clientes',
+    projectTagUnitTests: 'Testes unitários',
+
+    expFreelancerText:
+      'Desenvolvimento de aplicações web full stack, APIs em Python (Flask/FastAPI), manipulação de dados e sistemas de gestão com arquitetura limpa, foco em UX e bases relacionais.',
 
     aboutTitle: 'Sobre mim',
     aboutP1:
@@ -209,6 +215,13 @@ const translations = {
     expTitle: 'Development, Data & Reliability Experience',
     expSubtitle:
       'Software developer and web applications with system reliability, data, and solution delivery.',
+
+    expCedisText:
+      'Bug diagnostics and resolution in C# and JavaScript, unit testing, IIS deployment, and SQL Server (SSMS) maintenance, ensuring stability and technical alignment with clients.',
+    projectTagUnitTests: 'Unit testing',
+
+    expFreelancerText:
+      'Full stack web application development, Python APIs (Flask/FastAPI), data manipulation, and management systems with clean architecture, UX focus, and relational databases.',
 
     aboutTitle: 'About me',
     aboutP1:

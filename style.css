@@ -449,6 +449,16 @@ body {
   color: var(--text);
 }
 
+.info-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-card .project-tags {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;
