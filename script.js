@@ -181,6 +181,44 @@ const translations = {
       'Interface web para gestão de propriedades de curta duração (alojamento local/temporada) e longa duração (estudantes/contratos).',
     project3_highlight:
       'Separação modular de fluxos, visualização de carteira e preparação para integração com API e Banco de Dados.',
+    aboutHeroTag: 'Full Stack Software Developer • Python, JavaScript, C# & SQL',
+    aboutHeroTitle: "Trajetória em <span class='highlight'>Engenharia de Software</span>, Dados & Confiabilidade",
+    aboutHeroSubtitle:
+      'Como construo aplicações web, APIs e rotinas de sustentação com foco em estabilidade operacional, clareza arquitetural e impacto real em produção.',
+    aboutSummaryTitle: 'Resumo',
+    aboutSummaryP1:
+      'Sou estudante de Análise e Desenvolvimento de Sistemas (Estácio) baseado em Lisboa, com atuação que une confiabilidade de sistemas em ambiente corporativo e desenvolvimento full stack orientado a dados.',
+    aboutSummaryP2:
+      'Na Cedis Consultores em Sistemas de Informação (Systems Reliability & Support), atuo no diagnóstico de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo continuidade operacional e alinhamento técnico com clientes.',
+    aboutSummaryP3:
+      'Como Software Developer Freelancer, desenho e entrego soluções sob medida usando Python (Flask, FastAPI, Django), JavaScript/React e bancos relacionais (PostgreSQL, SQL Server). No catálogo prático, isso aparece em produtos como o Comparador de Faturas e Tarifas (lógica de cálculo e leitura comercial), o Studio NM (SPA em React e Tailwind CSS focada em conversão) e a Gestão de Imóveis de curta e longa duração (com galeria visual para preservar o código privado).',
+    aboutExpTitle: 'Experiência Técnica',
+    aboutExpSubtitle:
+      'Atuação focada exclusivamente em engenharia de software, confiabilidade de aplicações e dados.',
+    expCedisMeta: 'Fev 2026 – Atual • Sintra, Portugal',
+    expCedisDesc:
+      'Diagnóstico e resolução de bugs em C# e JavaScript, testes unitários, publicação em IIS e manutenção de bases SQL Server (SSMS), garantindo estabilidade e alinhamento técnico com clientes.',
+    expFreelancerMeta: 'Mar 2025 – Atual • Lisboa, Portugal',
+    expFreelancerDesc:
+      'Desenvolvimento de aplicações web full stack, APIs em Python (Flask/FastAPI), interfaces em React, manipulação de dados e sistemas de gestão com arquitetura limpa e bases relacionais.',
+    aboutEduTitle: 'Formação & Certificações',
+    aboutEduSubtitle:
+      'Graduação, formações concluídas e trilhas em andamento (fácil de expandir com novos cursos).',
+    eduDegreeMeta: 'Previsão 2027 • Graduação',
+    eduDegreeTitle: 'Análise e Desenvolvimento de Sistemas',
+    eduDegreeDesc:
+      'Estácio — Graduação focada em engenharia de software, modelagem de dados, arquitetura de sistemas e boas práticas.',
+    eduWebMeta: 'Concluído • 2025',
+    eduWebTitle: 'Web Developer',
+    eduWebDesc:
+      'ProgBR — Formação prática em desenvolvimento web full stack, JavaScript, APIs e fundamentos de aplicações.',
+    eduCloudMeta: 'Em curso • Cloud',
+    eduCloudTitle: 'AWS Certified Cloud Practitioner',
+    eduCloudDesc:
+      'Trilha de fundamentos de nuvem AWS: arquitetura, segurança, IAM, redes, custos e modelos de serviço.',
+    tagUnitTests: 'Testes unitários',
+    tagInProgress: 'Em andamento',
+    tagCompleted: 'Concluído',
   },
 
   en: {
@@ -276,6 +314,44 @@ const translations = {
       'Web interface for managing short-term rentals and long-term student/lease properties.',
     project3_highlight:
       'Modular workflow separation, portfolio overview, and API-ready structure with database integration.',
+    aboutHeroTag: 'Full Stack Software Developer • Python, JavaScript, C# & SQL',
+    aboutHeroTitle: "Journey in <span class='highlight'>Software Engineering</span>, Data & Reliability",
+    aboutHeroSubtitle:
+      'How I build web applications, APIs, and support workflows focused on operational stability, architectural clarity, and real production impact.',
+    aboutSummaryTitle: 'Summary',
+    aboutSummaryP1:
+      'I am a Systems Analysis and Development student (Estácio) based in Lisbon, combining enterprise reliability engineering with data-driven full-stack development.',
+    aboutSummaryP2:
+      'At Cedis Consultores em Sistemas de Informação (Systems Reliability & Support), I handle C# and JavaScript bug diagnostics, unit testing, IIS deployments, and SQL Server (SSMS) maintenance to keep operations stable and aligned with clients.',
+    aboutSummaryP3:
+      'As a Freelance Software Developer, I design and deliver tailored solutions with Python (Flask, FastAPI, Django), JavaScript/React, and relational databases (PostgreSQL, SQL Server). In practice, this shows up in projects like the Invoice & Tariff Comparator (calculation logic and commercial clarity), Studio NM (React & Tailwind CSS SPA built for conversion), and Short & Long-Term Property Management (with a screenshot gallery to keep private code protected).',
+    aboutExpTitle: 'Technical Experience',
+    aboutExpSubtitle:
+      'Focused exclusively on software engineering, application reliability, and data.',
+    expCedisMeta: 'Feb 2026 – Present • Sintra, Portugal',
+    expCedisDesc:
+      'C# and JavaScript bug diagnostics, unit testing, IIS deployments, and SQL Server (SSMS) maintenance, ensuring stability and technical alignment with clients.',
+    expFreelancerMeta: 'Mar 2025 – Present • Lisbon, Portugal',
+    expFreelancerDesc:
+      'Full-stack web applications, Python APIs (Flask/FastAPI), React interfaces, data handling, and management systems with clean architecture and relational databases.',
+    aboutEduTitle: 'Education & Certifications',
+    aboutEduSubtitle:
+      'Degree, completed programs, and tracks in progress (easy to expand with new courses).',
+    eduDegreeMeta: 'Expected 2027 • Degree',
+    eduDegreeTitle: 'Systems Analysis and Development',
+    eduDegreeDesc:
+      'Estácio — Degree focused on software engineering, data modeling, system architecture, and development best practices.',
+    eduWebMeta: 'Completed • 2025',
+    eduWebTitle: 'Web Developer',
+    eduWebDesc:
+      'ProgBR — Hands-on program in full-stack web development, JavaScript, APIs, and application fundamentals.',
+    eduCloudMeta: 'In progress • Cloud',
+    eduCloudTitle: 'AWS Certified Cloud Practitioner',
+    eduCloudDesc:
+      'AWS cloud fundamentals track: architecture, security, IAM, networking, billing, and service models.',
+    tagUnitTests: 'Unit testing',
+    tagInProgress: 'In progress',
+    tagCompleted: 'Completed',
   },
 };
 
@@ -370,7 +446,7 @@ function applyTranslations(lang) {
     const key = el.getAttribute('data-translate');
     if (!key || !(key in dict)) return;
 
-    if (key === 'heroTitle') {
+    if (key === 'heroTitle' || key === 'aboutHeroTitle') {
       el.innerHTML = dict[key];
     } else if (key === 'footerRights') {
       const year = yearSpan ? yearSpan.textContent : String(new Date().getFullYear());
