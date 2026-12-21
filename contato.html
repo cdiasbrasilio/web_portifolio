@@ -43,7 +43,7 @@
     <section class="hero">
       <div class="container">
         <p class="hero-tag" data-translate="contactTitle">Contato</p>
-        <h1>Vamos <span class="highlight">conversar</span></h1>
+        <h1 data-translate="contactHeading">Vamos <span class="highlight">conversar</span></h1>
         <p class="hero-subtitle" data-translate="contactText">
           Curtiu meu trabalho ou quer conversar sobre alguma oportunidade técnica? Ficarei feliz em falar com você.
         </p>
@@ -51,23 +51,40 @@
     </section>
 
     <section class="section section-alt">
-      <div class="container section-grid">
-        <div>
-          <h2 class="section-title">Canais diretos</h2>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" data-translate="contactChannelsTitle">Canais diretos</h2>
+            <p class="section-subtitle" data-translate="contactChannelsSubtitle">
+              Escolha o canal mais prático para oportunidades em Engenharia de Software, Dados ou freelas.
+            </p>
+          </div>
         </div>
-        <div class="section-content">
-          <p class="contact-highlight">
-            <strong data-translate="contactEmail">Email:</strong>
-            <a href="mailto:c.diasbrasilio@outlook.com">c.diasbrasilio@outlook.com</a>
-          </p>
-          <p class="contact-highlight">
-            <strong data-translate="contactLinkedin">LinkedIn:</strong>
-            <a href="https://www.linkedin.com/in/cristiano-brasilio/" target="_blank" rel="noreferrer">linkedin.com/in/cristiano-brasilio</a>
-          </p>
-          <p class="contact-highlight">
-            <strong data-translate="contactGithub">GitHub:</strong>
-            <a href="https://github.com/cdiasbrasilio" target="_blank" rel="noreferrer">github.com/cdiasbrasilio</a>
-          </p>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactEmail">Email:</p>
+            <h3><a href="mailto:c.diasbrasilio@outlook.com">c.diasbrasilio@outlook.com</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactEmailDesc">
+              Resposta direta para propostas, entrevistas e detalhes de projeto.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactLinkedin">LinkedIn:</p>
+            <h3><a href="https://www.linkedin.com/in/cristiano-brasilio/" target="_blank" rel="noreferrer">linkedin.com/in/cristiano-brasilio</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactLinkedinDesc">
+              Histórico profissional, recomendações e networking técnico.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <p class="info-meta" data-translate="contactGithub">GitHub:</p>
+            <h3><a href="https://github.com/cdiasbrasilio" target="_blank" rel="noreferrer">github.com/cdiasbrasilio</a></h3>
+            <p style="color: var(--muted); margin: 0;" data-translate="contactGithubDesc">
+              Repositórios públicos, experimentos e código de projetos.
+            </p>
+          </article>
         </div>
       </div>
     </section>

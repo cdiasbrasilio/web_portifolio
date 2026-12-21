@@ -220,6 +220,14 @@ const translations = {
     tagInProgress: 'Em andamento',
     tagCompleted: 'Concluído',
     projectsPageTitle: "Portfólio de <span class='highlight'>Projetos</span>",
+
+    contactHeading: "Vamos <span class='highlight'>conversar</span>",
+    contactChannelsTitle: 'Canais diretos',
+    contactChannelsSubtitle:
+      'Escolha o canal mais prático para oportunidades em Engenharia de Software, Dados ou freelas.',
+    contactEmailDesc: 'Resposta direta para propostas, entrevistas e detalhes de projeto.',
+    contactLinkedinDesc: 'Histórico profissional, recomendações e networking técnico.',
+    contactGithubDesc: 'Repositórios públicos, experimentos e código de projetos.',
   },
 
   en: {
@@ -354,6 +362,14 @@ const translations = {
     tagInProgress: 'In progress',
     tagCompleted: 'Completed',
     projectsPageTitle: "Portfolio of <span class='highlight'>Projects</span>",
+
+    contactHeading: "Let's <span class='highlight'>talk</span>",
+    contactChannelsTitle: 'Direct channels',
+    contactChannelsSubtitle:
+      'Pick the most convenient channel for Software Engineering, Data, or freelance opportunities.',
+    contactEmailDesc: 'Direct replies for roles, interviews, and project scope.',
+    contactLinkedinDesc: 'Work history, recommendations, and technical networking.',
+    contactGithubDesc: 'Public repositories, experiments, and project code.',
   },
 };
 
@@ -448,7 +464,7 @@ function applyTranslations(lang) {
     const key = el.getAttribute('data-translate');
     if (!key || !(key in dict)) return;
 
-    if (key === 'heroTitle' || key === 'aboutHeroTitle' || key === 'projectsPageTitle') {
+    if (key === 'heroTitle' || key === 'aboutHeroTitle' || key === 'projectsPageTitle' || key === 'contactHeading') {
       el.innerHTML = dict[key];
     } else if (key === 'footerRights') {
       const year = yearSpan ? yearSpan.textContent : String(new Date().getFullYear());
