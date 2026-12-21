@@ -97,7 +97,7 @@ const translations = {
     heroTag: 'Full Stack Software Developer • Python, JavaScript, C# & SQL',
     heroTitle: "Olá, eu sou <span class='highlight'>Cristiano Brasilio</span>.",
     heroSubtitle:
-      'Desenvolvedor focado em aplicações web escaláveis, confiabilidade de sistemas (C#/.NET, SQL Server, IIS) e automação com Python, React e Flask.',
+      'Desenvolvedor focado em soluções full stack orientadas a dados, combinando APIs e web apps em Python (Flask, FastAPI), interfaces em React e bases relacionais (SQL Server, PostgreSQL)',
     btnProjects: 'Ver projetos',
     btnContact: 'Entrar em contato',
     btnMoreAbout: 'Ver trajetória completa',
@@ -105,16 +105,16 @@ const translations = {
     heroAvailable: 'Disponível para oportunidades em Engenharia de Software & Dados.',
 
     cardLocationTitle: 'Baseado em',
-    cardLocationText: 'Lisboa / Sintra, Portugal',
+    cardLocationText: 'Lisboa, Portugal',
     cardCurrentTitle: 'Atuação atual (Tech)',
-    cardCurrentText: 'Cedis (Systems Reliability) & Freelancer',
+    cardCurrentText: 'Cedis - Consultoria de Informática e Software & Freelancer',
     cardExpTitle: 'Experiência',
     cardExpText: 'Desenvolvimento Full Stack, Confiabilidade & Dados',
     cardStackTitle: 'Stacks principais',
 
-    expTitle: 'Experiência em Desenvolvimento & Confiabilidade',
+    expTitle: 'Experiência em Desenvolvimento, Dados & Confiabilidade',
     expSubtitle:
-      'Foco exclusivo na minha trajetória recente em engenharia de software, suporte técnico avançado e entrega de soluções.',
+      'Desenvolvedor de software e wep aplicações com confiabilidade de sistemas, dados e entrega de soluções.',
 
     aboutTitle: 'Sobre mim',
     aboutP1:
@@ -191,7 +191,7 @@ const translations = {
     heroTag: 'Full Stack Software Developer • Python, JavaScript, C# & SQL',
     heroTitle: "Hello, I'm <span class='highlight'>Cristiano Brasilio</span>.",
     heroSubtitle:
-      'Developer focused on scalable web applications, systems reliability (C#/.NET, SQL Server, IIS), and automation with Python, React, and Flask.',
+      'Developer focused on data-driven full-stack solutions, combining APIs and web apps in Python (Flask, FastAPI), interfaces in React, and relational databases (SQL Server, PostgreSQL)',
     btnProjects: 'View projects',
     btnContact: 'Get in touch',
     btnMoreAbout: 'View full background',
@@ -199,16 +199,16 @@ const translations = {
     heroAvailable: 'Open to Software Engineering & Data opportunities.',
 
     cardLocationTitle: 'Based in',
-    cardLocationText: 'Lisbon / Sintra, Portugal',
+    cardLocationText: 'Lisbon, Portugal',
     cardCurrentTitle: 'Current roles (Tech)',
-    cardCurrentText: 'Cedis (Systems Reliability) & Freelancer',
+    cardCurrentText: 'Cedis - IT and Software Consulting & Freelancer',
     cardExpTitle: 'Experience',
     cardExpText: 'Full Stack Development, Reliability & Data',
     cardStackTitle: 'Core stacks',
 
-    expTitle: 'Development & Reliability Experience',
+    expTitle: 'Development, Data & Reliability Experience',
     expSubtitle:
-      'Focused exclusively on recent software engineering, advanced technical support, and product delivery.',
+      'Software developer and web applications with system reliability, data, and solution delivery.',
 
     aboutTitle: 'About me',
     aboutP1:
